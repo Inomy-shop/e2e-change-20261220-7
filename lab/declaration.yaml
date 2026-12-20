@@ -6,7 +6,7 @@ repositories:
 runtime: python-uv
 flows:
 - id: shop
-  owner: walk-maya@inomy.shop
+  owner: gaurav@inomy.shop
   state: in_code
   kinds_of_case:
   - id: plain_ask
